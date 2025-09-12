@@ -44,7 +44,7 @@ public:
 		vel.y = velY;
 
 		s.setRadius(8.f);
-		s.setOrigin({s.getRadius(), s.getRadius()});
+		s.setOrigin({ s.getRadius(), s.getRadius() });
 		s.setPosition(pos);
 		s.setFillColor(color);
 	}
@@ -101,6 +101,7 @@ int main() {
 	Particle particle1(600, 700, 4, 0, sf::Color::Red);
 	Particle particle2(300, 400, 3, 2, sf::Color::Green);
 	Particle particle3(1000, 600, -5, 1, sf::Color::Cyan);
+	Particle particle4(500, 300, -4, 1, sf::Color::Magenta);
 
 	// While window is open
 	while (window.isOpen()) {
@@ -117,12 +118,14 @@ int main() {
 		particle1.updatePhysics(source);
 		particle2.updatePhysics(source);
 		particle3.updatePhysics(source);
-        
+		particle4.updatePhysics(source);
+
 		// Draw everything
 		source.render(window);
 		particle1.render(window);
 		particle2.render(window);
 		particle3.render(window);
+		particle4.render(window);
 
 		// Display
 		window.display();
