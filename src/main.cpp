@@ -32,7 +32,6 @@ public:
 class Particle {
 	sf::Vector2f pos;
 	sf::Vector2f vel;
-	float strength;
 	sf::CircleShape s;
 
 public:
